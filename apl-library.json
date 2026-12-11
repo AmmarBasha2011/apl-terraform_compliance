@@ -1,0 +1,20 @@
+{
+  "name": "terraform_compliance",
+  "package": "terraform_compliance",
+  "version": "1.0.0",
+  "title": "مكتبة terraform_compliance للغة APL",
+  "description": "مكتبة terraform_compliance للغة APL. كلمات عربية للغة APL تلف حزمة terraform_compliance.",
+  "entry": "terraform_compliance_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "terraform_compliance"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "terraform_compliance"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-terraform_compliance"
+}
