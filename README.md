@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة terraform_compliance للغة APL
 
 مكتبة terraform_compliance للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `terraform_compliance`.
